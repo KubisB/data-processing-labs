@@ -1,0 +1,10 @@
+# Pomiar wilgotnosci wzglednej
+# Stacja: ST02_widzew
+# Data: 2025-03-01
+hour,humidity_pct
+00,70.7
+04,61.3
+08,53.9
+12,86.8
+16,93.0
+20,73.1

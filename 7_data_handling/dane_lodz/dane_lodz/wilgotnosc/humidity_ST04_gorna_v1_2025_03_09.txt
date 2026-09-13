@@ -1,0 +1,10 @@
+# Pomiar wilgotnosci wzglednej
+# Stacja: ST04_gorna
+# Data: 2025-03-09
+hour,humidity_pct
+00,70.0
+04,57.7
+08,44.4
+12,76.4
+16,56.9
+20,73.1

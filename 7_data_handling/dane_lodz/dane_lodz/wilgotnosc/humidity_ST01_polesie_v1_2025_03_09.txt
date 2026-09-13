@@ -1,0 +1,10 @@
+# Pomiar wilgotnosci wzglednej
+# Stacja: ST01_polesie
+# Data: 2025-03-09
+hour,humidity_pct
+00,78.9
+04,94.5
+08,68.8
+12,73.5
+16,60.0
+20,90.5

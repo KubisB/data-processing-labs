@@ -1,0 +1,10 @@
+# Pomiar wilgotnosci wzglednej
+# Stacja: ST03_baluty
+# Data: 2025-03-03
+hour,humidity_pct
+00,84.9
+04,88.7
+08,91.2
+12,62.8
+16,61.8
+20,60.6
